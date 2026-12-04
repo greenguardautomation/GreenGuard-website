@@ -211,10 +211,16 @@ p { margin: 0; }
   .panel:has(> .has-figures) .panel-head { order: 0; }
   .panel:has(> .has-figures) .panel-foot { order: 2; }
   .panel-media--contain.has-figures {
-    position: relative; inset: auto; order: 1; flex: 1 1 0; min-height: 240px; width: 100%; margin: var(--panel-gap) 0;
+    position: relative; inset: auto; order: 1; flex: 1 1 0; min-height: 140px; width: 100%; margin: var(--panel-gap) 0;
   }
   .panel-media--contain.has-figures picture { position: absolute; top: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; max-width: 98vw; }
   .panel-media--contain.has-figures img { object-position: 50% 0; }
+}
+/* Low screens (laptops, zoomed browsers): tighter padding and gaps, so the whole panel still fits on one screen.
+   The picture takes whatever height is left. */
+@media (min-width: 621px) and (max-height: 820px) {
+  .panel:has(> .has-figures) { padding-top: calc(var(--nav-h) + 4vh); padding-bottom: 4vh; --panel-gap: clamp(12px, 2.2vh, 18px); }
+  .panel:has(> .has-figures) .panel-foot { gap: 16px; }
 }
 @media (max-width: 620px) { .panel:has(> .has-figures) { --panel-gap: 24px; } }
 .panel--bright .panel-media::after, .panel--photo .panel-media::after {
