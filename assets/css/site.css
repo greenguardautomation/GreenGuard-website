@@ -131,7 +131,8 @@ p { margin: 0; }
   font: 500 15px var(--font); padding: 8px 14px; border-radius: var(--radius); cursor: pointer;
 }
 
-@media (max-width: 760px) {
+/* Below 940 px the full menu, two language links and the contact button no longer fit on one line */
+@media (max-width: 940px) {
   .nav-links { display: none; }
   .nav-cta .btn { display: none; }
   .menu-btn { display: block; }
@@ -630,6 +631,12 @@ legend { font-size: 18px; font-weight: 600; margin-bottom: 14px; padding: 0; }
   .nav-cta { gap: 2px; }
   .lang-link { padding: 10px 6px; font-size: 13px; }
   .menu-btn { padding: 8px 12px; }
+}
+@media (max-width: 520px) {
+  /* Phones: two language links do not fit beside the logo and the menu button, so each one shows as its
+     two-letter code (EN, DE, DA). The full name stays in the link for screen readers. */
+  .lang-link { font-size: 0; padding: 10px 7px; }
+  .lang-link::after { content: attr(data-lang); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
 }
 /* Nothing may make a phone page wider than the screen */
 .order-visual { overflow: hidden; }

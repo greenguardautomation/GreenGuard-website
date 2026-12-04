@@ -14,15 +14,18 @@ Company website for GreenGuard Automation: the Ecoray laser weeder.
 | `reserver.html` | `/reserver` | "Få et tilbud" form in Danish, prices in kroner. The brochure and flyer QR code (`/e1`) sends Danish phones here |
 | `technology.html`, `support.html` | `/technology`, `/support` | How Ecoray works, questions and answers |
 | `da/*.html` | `/da/…` | The Danish version of the home, Ecoray, technology, support and company pages |
+| `de/*.html` | `/de/…` | The German version of the home, Ecoray, technology, support and company pages |
 | `about.html` | `/about` | Who we are, team, supporters, contact |
 | `privacy.html`, `terms.html` | | Legal pages |
 | `m/index.html` | `/m` | Owner support page behind the nameplate QR code. Never delete. |
 | `404.html` | | Shown for any unknown address |
 | `e1/index.html` | `/e1` | QR-code redirect from the machine nameplate. Never delete. |
 
-## Danish and English
+## Danish, English and German
 
-English pages sit in the root folder and show prices in euros. Danish pages sit in `da/` and show prices in kroner. A visitor whose browser is set to Danish is sent to the Danish page automatically; the "Dansk" / "English" link in the header switches language and is remembered. When you change a text, change it in both the English page and the Danish page with the same file name in `da/`.
+English pages sit in the root folder, Danish pages in `da/` and German pages in `de/`. A visitor whose browser is set to Danish or German is sent to that language automatically; the language links in the header ("English", "Dansk", "Deutsch") switch language and the choice is remembered. On phones the links show as two-letter codes (EN, DA, DE) to fit beside the menu button. When you change a text, change it in the English page and in the pages with the same file name in `da/` and `de/`.
+
+The German version has no free-trial page (the SMV:Robot scheme is for farms in Denmark) and no quote form yet; its privacy and terms links lead to the English pages.
 
 Every page is plain HTML. To change a text, open the page on GitHub, click the pencil icon, edit the words between the tags, and commit. The change is live in a few minutes.
 
