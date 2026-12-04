@@ -269,6 +269,17 @@ p { margin: 0; }
 .split--flip > :first-child { order: 2; }
 .split-media { border-radius: var(--radius); overflow: hidden; background: var(--soil); }
 .split-media img, .split-media video { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+/* A photo with a label drawn on top: a frame around the module, a line and its name.
+   The words sit in the page, not in the picture, so each language has its own. */
+.split-figure { margin: 0; }
+.split-figure figcaption { margin-top: 10px; font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+.callout { position: relative; }
+.callout svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.callout rect, .callout path { fill: none; stroke: #fff; stroke-width: 3; }
+.callout circle { fill: #fff; }
+.callout text { fill: #fff; font-size: 56px; font-weight: 600; }
+.callout .callout-sub { fill: rgba(255,255,255,.82); font-size: 27px; font-weight: 500; letter-spacing: .1em; }
+@media (max-width: 620px) { .callout .callout-sub { display: none; } }
 .split-text p + p { margin-top: 14px; }
 .split-text .lede { margin-top: 16px; }
 @media (max-width: 860px) {
@@ -337,6 +348,15 @@ p { margin: 0; }
 .capacity p:last-child { margin-top: 8px; color: var(--ink-2); }
 #capacity .note { color: var(--ink-2); margin-top: 28px; }
 @media (max-width: 620px) { .capacity { grid-template-columns: 1fr; } }
+
+/* Three photos of the treatment: before, hit, days later, with a short description underneath */
+.stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 56px; }
+.stages figure { margin: 0; }
+.stages img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); background: var(--soil); }
+.stages figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-2); }
+.stages + .lede { margin-top: 40px; }
+.stages ~ .lede + p { margin-top: 14px; max-width: 62ch; color: var(--ink-2); }
+@media (max-width: 620px) { .stages { gap: 8px; margin-top: 40px; } .stages figcaption { font-size: 13px; } }
 
 /* FAQ */
 .faq { margin-top: 32px; border-top: 1px solid var(--line); }
