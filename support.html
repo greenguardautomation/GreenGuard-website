@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>(function(){try{if(!localStorage.getItem("gg-lang")&&(navigator.language||"").toLowerCase().indexOf("da")===0)location.replace("da/support.html"+location.hash)}catch(e){}})();</script>
+  <script>(function(){try{if(localStorage.getItem("gg-lang"))return;var l=(navigator.language||"").toLowerCase().slice(0,2);if(l==="da"||l==="de")location.replace(l+"/support.html"+location.hash)}catch(e){}})();</script>
   <title>Support | GreenGuard Automation</title>
   <meta name="description" content="Answers to common questions about Ecoray, owner support and how to reach a GreenGuard technician.">
   <link rel="canonical" href="https://greenguardautomation.com/support">
   <link rel="alternate" hreflang="en" href="https://greenguardautomation.com/support">
   <link rel="alternate" hreflang="da" href="https://greenguardautomation.com/da/support">
+  <link rel="alternate" hreflang="de" href="https://greenguardautomation.com/de/support">
   <link rel="alternate" hreflang="x-default" href="https://greenguardautomation.com/support">
   <meta name="theme-color" content="#0e1215">
 
@@ -28,7 +29,7 @@
   <link rel="apple-touch-icon" href="assets/img/brand/GGA_Logo-500.png">
 
   <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=f8759718">
+  <link rel="stylesheet" href="assets/css/site.css?v=a320c2ef">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the laser safe for the driver and people nearby?", "acceptedAnswer": {"@type": "Answer", "text": "The laser only fires inside a light-sealed hood with a rubber skirt that follows the ground. The safety interlocks are hardwired and work independently of the software."}}, {"@type": "Question", "name": "Which crops can Ecoray weed?", "acceptedAnswer": {"@type": "Answer", "text": "Ecoray is built for carrots, onions, beets and Nordmann fir. If you grow something else, tell us and we'll tell you how well it fits."}}, {"@type": "Question", "name": "How big can the weeds be?", "acceptedAnswer": {"@type": "Answer", "text": "Ecoray removes weeds at the seedling stage, from about 5 to 25 mm. That is when they are easiest to kill and before they compete with your crop, so plan the first pass early."}}, {"@type": "Question", "name": "Does it replace hoeing between the rows?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ecoray works in the row, between the crop plants, where hoeing can't reach. Keep your inter-row cultivation as it is."}}, {"@type": "Question", "name": "Which tractor do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Ecoray is three-point mounted and each module runs on its own gauge wheels, so it fits the tractor you already have: from about 30 hp at the PTO for two modules to about 120 hp for ten. Small tractors may need front ballast. Tell us your tractor model and we'll confirm the fit."}}]}
   </script>
@@ -93,6 +94,7 @@
   </nav>
   <div class="nav-cta">
     <a class="lang-link" href="da/support.html" hreflang="da" lang="da" data-lang="da">Dansk</a>
+    <a class="lang-link" href="de/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
     <a class="btn btn--primary btn--small" href="about.html#contact">Contact us</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
@@ -200,6 +202,7 @@
       <p>GreenGuard Automation ApS &copy; <span data-year>2026</span>, CVR 45534588, Bautavej 1A, 8210 Aarhus V</p>
       <ul>
         <li><a href="da/support.html" hreflang="da" lang="da" data-lang="da">Dansk</a></li>
+        <li><a href="de/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
         <li><a href="https://www.linkedin.com/company/greenguard-automation/">LinkedIn</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
