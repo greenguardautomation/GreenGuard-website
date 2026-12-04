@@ -202,8 +202,21 @@ p { margin: 0; }
   .panel-media--contain { inset: max(30vh, 220px) 0 max(26vh, 190px); }
   .panel-media--contain picture { height: auto; width: 100vw; max-width: none; }
 }
-.panel-media--contain.has-figures { bottom: max(27vh, 210px); }
-@media (max-width: 620px) { .panel-media--contain.has-figures { bottom: max(52vh, 380px); top: max(24vh, 180px); } }
+/* Home page product panel: heading, subtitle, picture and figures sit in one column with the same gap between
+   each, so the picture can never slide up under the subtitle on low or zoomed screens */
+.panel:has(> .has-figures) { --panel-gap: clamp(18px, 3vh, 32px); }
+.panel:has(> .has-figures) .panel-head p { margin-top: var(--panel-gap); }
+@media (min-width: 621px) {
+  .panel:has(> .has-figures) { justify-content: flex-start; }
+  .panel:has(> .has-figures) .panel-head { order: 0; }
+  .panel:has(> .has-figures) .panel-foot { order: 2; }
+  .panel-media--contain.has-figures {
+    position: relative; inset: auto; order: 1; flex: 1 1 0; min-height: 240px; width: 100%; margin: var(--panel-gap) 0;
+  }
+  .panel-media--contain.has-figures picture { position: absolute; top: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; max-width: 98vw; }
+  .panel-media--contain.has-figures img { object-position: 50% 0; }
+}
+@media (max-width: 620px) { .panel:has(> .has-figures) { --panel-gap: 24px; } }
 .panel--bright .panel-media::after, .panel--photo .panel-media::after {
   background: linear-gradient(to bottom, rgba(14,18,21,.78) 0%, rgba(14,18,21,.25) 42%, rgba(14,18,21,0) 60%, rgba(14,18,21,.6) 100%);
 }
